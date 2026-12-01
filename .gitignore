@@ -1,0 +1,21 @@
+# Виртуальное окружение Python
+.venv/
+venv/
+
+# IDE (OpenIDE / IntelliJ / PyCharm)
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Временная папка загрузки данных в блокноте
+cmapss_download/
+
+# ОС
+.DS_Store
+Thumbs.db
